@@ -1,0 +1,164 @@
+.navbar {
+  background-color: #0d1b2a !important;
+  font-family: Arial, sans-serif;
+}
+
+.navbar-brand {
+  color: white !important;
+  font-weight: bold;
+  font-size: 22px;
+}
+
+.navbar-nav {
+  margin-left: auto;
+}
+
+.nav-link {
+  color: white !important;
+  margin-left: 15px;
+}
+
+.nav-link:hover {
+  color: #00b4d8 !important;
+}
+
+.dropdown-menu {
+  background-color: white;
+}
+
+.hero {
+  height: 90vh;
+  background-image: url("https://www.travelandleisure.com/thmb/wsA6EXFuYkqtuJGLbQWw05-cwPs=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/lake-como-MOSTBEAUTIFUL0921-cb08f3beff1041e4beefc67b5e956b23.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  position: relative;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  background: rgba(0,0,0,0.5);
+}
+
+.hero .container {
+  position: relative;
+  z-index: 2;
+}
+
+.heading {
+  font-size: 3.5rem;
+  font-weight: bold;
+}
+
+.subheading {
+  font-size: 1.5rem;
+  margin-bottom: 20px;
+  font-weight: 300;
+}
+
+.hero .btn {
+  padding: 12px 30px;
+  border-radius: 30px;
+  font-size: 1.1rem;
+}
+
+.destination-card {
+  border: none;
+  border-radius: 15px;
+  overflow: hidden;
+  transition: all 0.4s ease;
+  position: relative;
+}
+
+.destination-card img {
+  height: 220px;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.destination-card:hover {
+  transform: translateY(-12px) scale(1.02);
+  box-shadow: 0 15px 35px rgba(0,0,0,0.25);
+}
+
+.destination-card:hover img {
+  transform: scale(1.1);
+}
+
+.destination-card .btn {
+  border-radius: 25px;
+  transition: 0.3s;
+}
+
+.destination-card .btn:hover {
+  background-color: #0077b6;
+  transform: scale(1.05);
+}
+
+
+.contact {
+  background-color: #f8f9fa;
+}
+
+.contact h2 {
+  font-weight: bold;
+  color: #0d1b2a;
+}
+
+.contact-form {
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: #00b4d8;
+  box-shadow: 0 0 5px rgba(0,180,216,0.4);
+}
+
+
+.btn-primary {
+  background-color: #00b4d8;
+  border: none;
+}
+
+.btn-primary:hover {
+  background-color: #0077b6;
+}
+
+
+.footer {
+  background-color: #0d1b2a;
+}
+
+.footer p {
+  margin: 0;
+  font-size: 0.9rem;
+}
+
+.social-icons {
+  margin-top: 10px;
+}
+
+.social-icons a {
+  color: white;
+  margin: 0 10px;
+  font-size: 1.2rem;
+  transition: 0.3s;
+}
+
+.social-icons a:hover {
+  color: #00b4d8;
+}
